@@ -815,3 +815,9 @@ main { flex: 1; }
   .referenciak { grid-template-columns: minmax(0, 1fr); }
 }
 .eset-kep.foto img[style*="max-width"] { margin: 0 auto; }
+
+/* Rólam: portré */
+.portre { float: right; width: 140px; height: auto; margin: .4rem 0 1rem 1.8rem; box-shadow: 0 1px 3px rgba(34,34,32,.18); }
+@media (max-width: 640px) {
+  .portre { width: 96px; margin: .3rem 0 .6rem 1rem; }
+}

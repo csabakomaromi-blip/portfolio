@@ -744,3 +744,5 @@ main { flex: 1; }
 @media (max-width: 480px) {
   .galeria.ket { grid-template-columns: minmax(0, 1fr); }
 }
+.galeria .allo { grid-row: span 3; }
+@media (max-width: 480px) { .galeria .allo { grid-row: auto; } }

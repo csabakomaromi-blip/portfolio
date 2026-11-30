@@ -737,6 +737,7 @@ main { flex: 1; }
 /* Fotó a fejrészben, panel nélkül */
 .eset-kep.foto { padding: 0; background: none; }
 .eset-kep.foto img { filter: none; }
+.eset-kep figcaption { margin-top: .6rem; font-size: .8rem; color: var(--szoveg-halvany); text-align: center; }
 
 /* Kétoszlopos galéria (fotók, kiadványoldalak) */
 .galeria.ket { grid-template-columns: repeat(2, minmax(0, 1fr)); }

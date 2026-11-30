@@ -728,3 +728,8 @@ main { flex: 1; }
 @media (max-width: 820px) {
   .ket-hasab { grid-template-columns: minmax(0, 1fr); }
 }
+.eset-szakasz a:not(.hivatkozas):not(.gomb),
+.eset-abra figcaption a { color: var(--oarany-szoveg); text-decoration-color: var(--oarany); text-underline-offset: .2em; }
+.linklista a { color: var(--grafit) !important; text-decoration: none !important; }
+.linklista a:hover { color: var(--oarany-szoveg) !important; }
+.galeria a, .folyamat a, .eset-abra > a { text-decoration: none; }

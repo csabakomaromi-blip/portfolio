@@ -746,3 +746,17 @@ main { flex: 1; }
 }
 .galeria .allo { grid-row: span 3; }
 @media (max-width: 480px) { .galeria .allo { grid-row: auto; } }
+
+/* Honlap + digitális elemek két hasábban */
+.digitalis {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(14px, 2vw, 24px);
+  align-items: start;
+  margin-top: 2rem;
+}
+.digitalis .eset-abra { margin-top: 0; }
+.digitalis .linklista { margin-top: 1.5rem; }
+@media (max-width: 820px) {
+  .digitalis { grid-template-columns: minmax(0, 1fr); }
+}

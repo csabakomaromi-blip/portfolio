@@ -1,0 +1,10 @@
+// Cloudflare Workers – csak statikus fájlok kiszolgálása (nincs futó programkód).
+// A honlap teljes tartalma a "site" mappában van.
+{
+  "name": "komaromicsaba",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page"
+  }
+}

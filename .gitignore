@@ -1,10 +1,5 @@
-node_modules/
-.next/
-out/
-coverage/
-*.tsbuildinfo
-next-env.d.ts
-.env*
-!.env.example
 .DS_Store
-*.log
+Thumbs.db
+desktop.ini
+.wrangler/
+node_modules/

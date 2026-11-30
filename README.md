@@ -1,34 +1,42 @@
-# Szakmai portfólió
+# Komáromi Csaba – portfólió
 
-Minimalista, reszponzív portfólió technikai alapja grafikai tervezéshez,
-kiadványszerkesztéshez és honlapszerkesztéshez.
+Személyes szakmai portfólió: grafikai tervezés, kiadványszerkesztés, weboldalak.
+Cél-domain: **komaromicsaba.hu**
 
-## Technológia
+## Felépítés
 
-Next.js App Router, TypeScript (strict), Tailwind CSS 4, ESLint.
-Node.js 20.9 vagy újabb szükséges; a felhőkörnyezetben Node.js 24 használatos.
+A honlap tiszta HTML- és CSS-fájlokból áll. Nincs hozzá szükség programcsomagokra,
+adatbázisra vagy fordításra.
 
-## Fejlesztés
-
-```sh
-npm ci
-npm run dev
+```
+site/                      ← maga a honlap (ezt szolgálja ki a tárhely)
+  index.html               ← főoldal
+  portfolio/index.html     ← portfólió
+  portfolio/lassu-ebredes/ ← esettanulmány
+  szolgaltatasok/          ← szolgáltatások
+  rolam/                   ← rólam
+  kapcsolat/               ← kapcsolat
+  404.html                 ← „nem található” oldal
+  assets/css/styles.css    ← minden stílus egy helyen (színek a fájl elején)
+  assets/fonts/            ← Inter Tight, Alegreya (SIL OFL licenc)
+  assets/img/              ← képek WebP-ben, projektenként külön mappában
+  assets/js/menu.js        ← mobilmenü
+wrangler.jsonc             ← Cloudflare-beállítás (csak statikus fájlok)
 ```
 
-Az alkalmazás a 3000-es porton indul. A kezdőoldal: `src/app/page.tsx`;
-a globális stílusok: `src/app/globals.css`; a metaadatok: `src/app/layout.tsx`.
-Az alaphoz nem szükséges API-kulcs, adatbázis vagy környezeti változó.
-A betűkészletek helyiek, a build nem tölt le külső fontokat.
+## Megtekintés a saját gépen
 
-## Ellenőrzés és éles mód
+Nyisd meg a `site/index.html` fájlt dupla kattintással. Az oldal internet nélkül is
+végigkattintható.
 
-```sh
-npm run lint
-npm run build
-npm run typecheck
-npm start
-```
+## Közzététel
 
-A build generálja a Next.js típusfájljait. Az `npm start` sikeres build után futtatható.
-Külön automatizált tesztcsomag még nincs; az alap ellenőrzése a lint,
-a build, a típusellenőrzés és a kezdőoldal HTTP-válaszának vizsgálata.
+A honlap a Cloudflare ingyenes csomagjával fut (Workers Static Assets). A Cloudflare
+a GitHub `main` ágának minden változása után automatikusan frissíti az élő oldalt.
+Bármely más statikus tárhelyre is feltölthető: elég a `site` mappa tartalma.
+
+## Mentés
+
+- A forráskód a GitHubon és a saját számítógépen is megvan.
+- Minden fejlesztési szakasz után teljes ZIP-mentés is készül.
+- A korábbi Next.js-változat a `nextjs-archiv` ágon / címkén érhető el.

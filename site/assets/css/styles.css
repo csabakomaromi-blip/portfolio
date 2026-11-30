@@ -714,3 +714,17 @@ main { flex: 1; }
   .folyamat { grid-template-columns: minmax(0, 1fr); }
   .folyamat .nyil { justify-self: center; transform: rotate(90deg); }
 }
+
+/* Szöveg + álló kép egymás mellett */
+.ket-hasab {
+  display: grid;
+  grid-template-columns: minmax(0, 40em) 250px;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+.ket-hasab p { margin: 0 0 1.1em; }
+.eset-abra.mitra { margin: 0; }
+.eset-abra.mitra img { width: 250px; max-width: 100%; }
+@media (max-width: 820px) {
+  .ket-hasab { grid-template-columns: minmax(0, 1fr); }
+}

@@ -895,3 +895,22 @@ main { flex: 1; }
   .szolg { grid-template-columns: minmax(0, 1fr); }
   .ref-kartyak { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Kapcsolat */
+.kapcsolat-racs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2rem clamp(2rem, 5vw, 4.5rem);
+  margin: clamp(1.6rem, 3vw, 2.4rem) 0 2.2rem;
+}
+.kapcsolat-tipp h2 {
+  margin: 0 0 .6rem;
+  font-family: var(--antikva);
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--grafit);
+}
+.kapcsolat .megjegyzes-kis { margin: 1.6rem 0 0; font-size: .9rem; color: var(--szoveg-halvany); }
+@media (max-width: 820px) {
+  .kapcsolat-racs { grid-template-columns: minmax(0, 1fr); }
+}

@@ -625,3 +625,92 @@ main { flex: 1; }
 @media (max-width: 480px) {
   .adatok div { grid-template-columns: minmax(0, 1fr); gap: .3rem; }
 }
+
+/* Világos képpanel (pl. logók) */
+.eset-kep.vilagos,
+.projektek .kep.vilagos {
+  display: grid;
+  place-items: center;
+  background: var(--papir-sotet);
+}
+.eset-kep.vilagos { min-height: 22rem; }
+.eset-kep.vilagos img,
+.projektek .kep.vilagos img {
+  width: auto;
+  max-width: 70%;
+  filter: none;
+}
+.projektek .kep.vilagos { aspect-ratio: 800 / 613; }
+.projektek .kep.vilagos img { max-height: 80%; }
+
+/* Folyamat: forrás → kész jel */
+.folyamat {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.folyamat figure {
+  margin: 0;
+}
+.folyamat .keret {
+  display: grid;
+  place-items: center;
+  min-height: 15rem;
+  padding: 2rem;
+  background: #fff;
+  border: 1px solid var(--vonal);
+}
+.folyamat .keret img { max-width: 100%; width: auto; }
+.folyamat figcaption {
+  margin-top: .6rem;
+  font-size: .85rem;
+  line-height: 1.45;
+  color: var(--szoveg-halvany);
+}
+.folyamat figcaption strong { color: var(--grafit); font-weight: 500; }
+.folyamat .nyil {
+  font-family: var(--antikva);
+  font-size: 2rem;
+  color: var(--oarany);
+}
+
+/* Egyedi kép szakaszon belül */
+.eset-abra { margin: 2rem 0 0; }
+.eset-abra img { width: 100%; box-shadow: 0 1px 3px rgb(0 0 0 / .18); }
+.eset-abra figcaption {
+  margin-top: .6rem;
+  font-size: .85rem;
+  line-height: 1.45;
+  color: var(--szoveg-halvany);
+}
+.eset-abra.keskeny { max-width: 760px; }
+
+/* Hivatkozáslista (prezentációk, csatornák) */
+.linklista {
+  max-width: 40em;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--vonal);
+}
+.linklista li { border-bottom: 1px solid var(--vonal); }
+.linklista a {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .9rem 0;
+  color: var(--grafit);
+  text-decoration: none;
+}
+.linklista a::after { content: "↗"; color: var(--oarany); }
+.linklista a:hover { color: var(--oarany-szoveg); }
+.linklista small { display: block; color: var(--szoveg-halvany); font-size: .85rem; }
+
+@media (max-width: 820px) {
+  .folyamat { grid-template-columns: minmax(0, 1fr); }
+  .folyamat .nyil { justify-self: center; transform: rotate(90deg); }
+}

@@ -26,8 +26,11 @@ wrangler.jsonc             ← Cloudflare-beállítás (csak statikus fájlok)
 
 ## Megtekintés a saját gépen
 
-Nyisd meg a `site/index.html` fájlt dupla kattintással. Az oldal internet nélkül is
-végigkattintható.
+A belső hivatkozások mappanévre végződnek (pl. `portfolio/`), mert a Cloudflare így
+szolgálja ki az oldalakat. Ezért a saját gépen egy egyszerű helyi kiszolgálóval érdemes
+megnézni: a `site` mappában futtasd a `python -m http.server 8000` parancsot, majd nyisd
+meg a böngészőben a `http://localhost:8000/` címet. (Dupla kattintással is megnyílik
+bármelyik oldal, de a menü ekkor mappalistát mutat.)
 
 ## Közzététel
 

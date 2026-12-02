@@ -878,3 +878,6 @@ main { flex: 1; }
 
 /* Kapcsolat */
 .kapcsolat .elerhetoseg { margin: clamp(1.8rem, 3vw, 2.4rem) 0 2.2rem; }
+
+/* Nagyítható képek: kattintásra a nagy változat nyílik meg */
+.galeria figure a, .eset-kep a, .eset-abra a { display: block; cursor: zoom-in; }

@@ -881,3 +881,5 @@ main { flex: 1; }
 
 /* Nagyítható képek: kattintásra a nagy változat nyílik meg */
 .galeria figure a, .eset-kep a, .eset-abra a { display: block; cursor: zoom-in; }
+.eset-abra.logo-kis { max-width: 180px; }
+.eset-abra.logo-kis img { box-shadow: none; border: 1px solid var(--vonal); }

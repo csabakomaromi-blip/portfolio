@@ -883,3 +883,8 @@ main { flex: 1; }
 .galeria figure a, .eset-kep a, .eset-abra a { display: block; cursor: zoom-in; }
 .eset-abra.logo-kis { max-width: 180px; }
 .eset-abra.logo-kis img { box-shadow: none; border: 1px solid var(--vonal); }
+
+/* Idézet */
+.idezet { margin: 1.8rem 0; padding: .2rem 0 .2rem 1.4rem; border-left: 2px solid var(--oarany); max-width: 36em; }
+.idezet p { margin: 0 0 .6rem; font-family: var(--antikva); font-size: 1.2rem; line-height: 1.5; font-style: italic; color: var(--grafit); }
+.idezet footer { font-size: .9rem; color: var(--szoveg-halvany); }
